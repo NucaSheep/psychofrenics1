@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PSYCHOFRENICS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 48px 20px;
+      color: #e8e5df;
+      background: #050505;
+      font-family: "Special Elite", "Courier New", monospace;
+    }
+    main { width: min(100%, 440px); text-align: center; }
+    h1 {
+      margin: 0 0 25px;
+      font-size: clamp(20px, 4vw, 27px);
+      font-weight: normal;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .cover {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      background: #171717;
+      border: 1px solid #292929;
+    }
+    audio {
+      display: block;
+      width: 100%;
+      margin-top: 24px;
+      filter: grayscale(1);
+    }
+    .note {
+      margin-top: 19px;
+      color: #77736d;
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>(lament of)the andalucían Sailor</h1>
+    <img class="cover" src="cover.jpeg" alt="Cover artwork">
+    <audio controls preload="metadata">
+      <source src="audio.mp3" type="audio/mpeg">
+      Your browser does not support audio playback.
+    </audio>
+    <p class="note">A RECORDING · 2026</p>
+  </main>
+</body>
+</html>
